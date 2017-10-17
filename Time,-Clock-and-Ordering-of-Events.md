@@ -1,1 +1,3 @@
 Notes on Time, Clock and Order of Events.
+
+Lamport Timestamps/Clocks - Defines a partial ordering on timestamps observed by different clocks in different processes. If C(a) is time when event 'a' happened and C(b) is the time event 'b' happen then C(a) < C(b) denotes that event 'a' happened before event 'b'. This is a partial order because any given a and b, neither C(a) < C(b) or C(a) > C(b) might be be true.
