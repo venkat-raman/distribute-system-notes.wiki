@@ -1,0 +1,1 @@
+Spark running on Yarn, two possible modes. Client vs Cluster mode. Client mode, the driver runs in the client process. In cluster mode, the driver runs in application master managed by Yarn in the container.
